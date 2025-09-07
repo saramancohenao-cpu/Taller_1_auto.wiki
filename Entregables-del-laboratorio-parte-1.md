@@ -1,6 +1,6 @@
 Welcome to the Taller_1_auto wiki!
 
-#Métricas de los modelos de aprendizaje
+# Métricas de los modelos de aprendizaje
 <img width="727" height="151" alt="image" src="https://github.com/user-attachments/assets/f3642053-4b8e-4065-8a2e-6a23bd275c70" />
 
 # Diagrama de Pipeline.
